@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/tAppoinment"
+        android:title="Appointments"
+
+        /> <item
+        android:id="@+id/tFavourit"
+        android:title="Favourite"
+
+        />
+    <item
+    android:id="@+id/tHistory"
+    android:title="History"
+
+    /> <item
+    android:id="@+id/tTry"
+    android:title="Try Hair Cuts"
+
+    /><item
+    android:id="@+id/tTry1"
+    android:title="Hair cut on Image"
+
+    />
+    <item
+        android:id="@+id/tReport"
+        android:title=" Report Issue"
+
+        />
+
+</menu>

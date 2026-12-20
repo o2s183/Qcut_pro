@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:background="@color/pink"
+            app:title="Register Your Salon"
+            app:titleTextColor="@android:color/white" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+         <TextView
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:text="Salon Name"
+             android:layout_marginBottom="5dp"
+             android:layout_marginStart="6dp"
+             />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/btn_but"
+                android:padding="12dp"
+                android:hint="Enter Salon Name"
+                android:id="@+id/etname"
+                android:layout_marginBottom="10dp"
+                />
+            <TextView
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:text="Salon Address"
+             android:layout_marginBottom="5dp"
+             android:layout_marginStart="6dp"
+             />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/btn_but"
+                android:padding="12dp"
+                android:hint="Enter Salon Address"
+                android:id="@+id/etAddress"
+                android:layout_marginBottom="10dp"
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Salon Timing"
+                android:layout_marginBottom="5dp"
+                android:layout_marginStart="6dp"
+
+                />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="6dp"
+                android:weightSum="2"
+                >
+                <EditText
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/btn_but"
+                    android:padding="12dp"
+                    android:layout_weight="1"
+                    android:hint="Start Time"
+                    android:id="@+id/etStratTime"
+                    android:layout_marginEnd="5dp"
+                    />
+                <EditText
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/btn_but"
+                    android:padding="12dp"
+                    android:layout_weight="1"
+                    android:hint="End Time"
+                    android:id="@+id/etEndTime"
+                    />
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Salon Opened For"
+                android:layout_marginBottom="5dp"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="10dp"
+                />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/btn_but"
+                android:padding="12dp"
+                android:hint="Select Day"
+                android:id="@+id/etDay"
+                android:layout_marginBottom="6dp"
+                /> <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Salon Type For"
+                android:layout_marginBottom="5dp"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="10dp"
+                />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/btn_but"
+                android:padding="12dp"
+                android:hint="Select Type"
+                android:id="@+id/etType"
+                android:layout_marginBottom="6dp"
+                /><TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Salon Service"
+                android:layout_marginBottom="5dp"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="10dp"
+                />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/btn_but"
+                android:padding="12dp"
+                android:hint="Enter Type"
+                android:id="@+id/etService"
+                android:layout_marginBottom="6dp"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Salon Coordinates"
+                android:layout_marginBottom="5dp"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="10dp"
+
+                />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="6dp"
+                android:weightSum="2"
+                >
+                <EditText
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/btn_but"
+                    android:padding="12dp"
+                    android:layout_weight="1"
+                    android:hint="Enter Latitude"
+                    android:id="@+id/etlatitude"
+                    android:layout_marginEnd="5dp"
+                    />
+                <EditText
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/btn_but"
+                    android:padding="12dp"
+                    android:layout_weight="1"
+                    android:hint="Enter Longitude"
+                    android:id="@+id/etLongitude"
+                    />
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Salon Rating"
+                android:layout_marginBottom="5dp"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="10dp" />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/btn_but"
+                android:padding="12dp"
+                android:hint="Enter Rating (0 - 5)"
+                android:inputType="numberDecimal"
+                android:id="@+id/etRating"
+                android:layout_marginBottom="10dp" />
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:layout_marginTop="16dp"
+                android:id="@+id/ivshopimage"
+                android:scaleType="centerCrop"
+                android:src="@drawable/baseline_storefront_24"
+                android:layout_marginBottom="16dp"
+                />
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add Image"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/pink"
+                android:id="@+id/btaddimage"
+                />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Register Shop"
+                android:background="@drawable/purple_gradient_bg"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="100dp"
+                android:id="@+id/registershop"
+                android:textColor="@color/white"
+                />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

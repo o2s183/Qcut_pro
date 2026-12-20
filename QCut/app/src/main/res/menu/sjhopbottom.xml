@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/btHome"
+        android:title="Home"
+        android:icon="@drawable/baseline_home_24"
+        /> <item
+        android:id="@+id/btBooking"
+        android:title="All Booking"
+        android:icon="@drawable/booking"
+        />
+    <item
+    android:id="@+id/btHistroy"
+    android:title="Histroy"
+    android:icon="@drawable/baseline_history_24"
+    /><item
+    android:id="@+id/btProfil"
+    android:title="Profil"
+    android:icon="@drawable/baseline_person_24"
+    />
+
+</menu>

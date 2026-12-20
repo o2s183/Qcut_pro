@@ -1,0 +1,49 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    android:background="#ffffff">
+
+    <ImageView
+        android:id="@+id/userImage"
+        android:layout_width="280dp"
+        android:layout_height="350dp"
+        android:layout_marginBottom="16dp"
+        android:scaleType="fitCenter"
+        android:layout_marginTop="100dp"
+        android:background="@android:color/darker_gray"/>
+
+    <Button
+        android:id="@+id/btnUpload"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Upload Photo"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnStyle1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply Haircut 1"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnStyle2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply Haircut 2"
+        android:layout_marginBottom="12dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Image"
+        android:layout_marginTop="16dp"
+        android:background="#4CAF50"
+        android:backgroundTint="@color/pink"
+        android:textColor="#ffffff"/>
+</LinearLayout>

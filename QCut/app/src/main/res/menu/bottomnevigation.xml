@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/btHome"
+        android:title="Home"
+        android:icon="@drawable/baseline_home_24"
+        /><item
+        android:id="@+id/btLocation"
+        android:title="Location"
+        android:icon="@drawable/baseline_location_on_24"
+        /><item
+        android:id="@+id/btMessage"
+        android:title="Message"
+        android:icon="@drawable/baseline_message_24"
+        /><item
+        android:id="@+id/btProfil"
+        android:title="Profil"
+        android:icon="@drawable/baseline_person_24"
+        />
+
+</menu>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+       >
+
+        <!-- Toolbar -->
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:background="@color/pink"
+            app:title="Upadate Services"
+            app:titleTextColor="@android:color/white" />
+
+        <!-- Instruction Text -->
+        <TextView
+            android:id="@+id/tvInstruction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update your service list (e.g., Haircut-200, Trim-200)"
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:paddingTop="20dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginStart="16dp"
+            android:paddingBottom="10dp" />
+
+        <!-- EditText for services -->
+        <EditText
+            android:id="@+id/etServices"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Enter services here..."
+            android:inputType="textMultiLine"
+            android:gravity="top|start"
+            android:background="@drawable/btn_but"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="16dp"
+            android:padding="20dp"
+            android:textSize="15sp" />
+
+        <!-- Button -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnUpdateServices"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Services"
+            android:background="@drawable/purple_gradient_bg"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="20dp"
+            android:padding="12dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginStart="16dp"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-medium" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
